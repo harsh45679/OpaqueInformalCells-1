@@ -1,2 +1,10 @@
 
 @import "tailwindcss";
+
+
+*{
+  font-family : "Girloy"
+}
+::selection{
+  color : rgb(232 , 147 , 47)
+}
